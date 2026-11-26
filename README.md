@@ -1,42 +1,186 @@
-# Hi there, I'm Gino James! 👋
+# Gino James | AI/ML Engineer & Data Scientist
 
-![Welcome Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Gino%20James&fontSize=60&fontAlignY=35&desc=Data%20Scientist%20|%20Web%20Developer%20|%20AI%20&%20ML%20Enthusiast&descAlign=62&descAlignY=65)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1A,50:172554,100:4338CA&height=210&section=header&text=GINO%20JAMES&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20MACHINE%20LEARNING%20%7C%20DATA%20SCIENCE&descSize=13&descAlignY=62" width="100%"/>
+</p>
 
-## 🚀 About Me
+<p align="center">
+  <b>AI / ML ENGINEER</b> &nbsp; • &nbsp; <b>DATA SCIENTIST</b>
+</p>
 
-I'm a passionate **Data Scientist**, **Web Developer**, and **AI/ML Enthusiast** who loves transforming ideas into tech solutions and driving innovation with data. I enjoy building intelligent systems, crafting web apps, and exploring the future of AI and technology.
+<p align="center">
+  Building intelligent systems through data, algorithms and engineering.
+</p>
 
-- 🌱 Currently exploring: Generative AI, Blockchain, Advanced Data Visualization
-- 🔭 Working on: Open-source ML projects, full-stack web applications, and data-driven storytelling
-- 💬 Ask me about: Machine Learning, Python, JavaScript, React, Data Science, APIs
-- ⚡ Fun fact: I create crypto-market memes and love tech-inspired storytelling!
-- ✨ Always curious, always learning, always building.
-
----
-
-## 🧰 My Tech Stack
-
-![Python](https://img.shields.io/badge/-Python-333?style=flat-square&logo=python)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-333?style=flat-square&logo=tensorflow)
-![Scikit-Learn](https://img.shields.io/badge/-Scikit%20Learn-333?style=flat-square&logo=scikit-learn)
-![SQL](https://img.shields.io/badge/-SQL-333?style=flat-square&logo=mysql)
-![HTML5](https://img.shields.io/badge/-HTML5-333?style=flat-square&logo=html5)
-![CSS3](https://img.shields.io/badge/-CSS3-333?style=flat-square&logo=css3)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-333?style=flat-square&logo=tailwind-css)
-![MongoDB](https://img.shields.io/badge/-MongoDB-333?style=flat-square&logo=mongodb)
-![Git](https://img.shields.io/badge/-Git-333?style=flat-square&logo=git)
-![Machine Learning](https://img.shields.io/badge/-Machine_Learning-333?style=flat-square&logo=machine-learning)
+<p align="center">
+  <a href="https://www.linkedin.com/in/gino-james-010931255/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="https://github.com/gino-james">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+  </a>
+  <a href="https://gino-james-webgj-s1uy.onrender.com/">
+    <img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-## 👇 Connect with Me
+## 👨‍💻 About Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gino%20James-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gino-james-010931255/)
-[![Portfolio Website](https://img.shields.io/badge/Website-Visit%20Now-ff69b4?style=for-the-badge&logo=Google-Chrome)](https://gino-james-webgj-s1uy.onrender.com/)
+I'm Gino James, a Computer Science graduate focused on Artificial Intelligence, Machine Learning and Data Science.
+
+I'm interested in developing machine learning models, analysing complex datasets, experimenting with algorithms and building practical intelligent systems.
+
+My primary professional direction is **AI/ML Engineering**, supported by my foundation in Data Science and Software Development.
+
+### Areas of Focus
+
+- Artificial Intelligence & Machine Learning
+- Deep Learning & Neural Networks
+- Data Science & Statistical Analysis
+- Predictive Modelling & Forecasting
+- Applied AI & Generative AI
+- Model Development & Deployment
 
 ---
 
-> _"Data is the new oil, and code is the refinery."_  
-> _Let's build the future, one project at a time!_
+## 💻 Programming Languages
 
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp" />
+</p>
+
+- Python
+- C++
+- SQL
+
+---
+
+## 📊 Data Science & Analytics
+
+<p>
+  <img src="https://skillicons.dev/icons?i=numpy,pandas" />
+</p>
+
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Exploratory Data Analysis (EDA)
+- Data Cleaning & Preprocessing
+- Statistical Analysis
+- Data Visualization
+
+---
+
+## 🤖 Machine Learning & Deep Learning
+
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn" />
+</p>
+
+- Scikit-learn
+- TensorFlow
+- XGBoost
+- Regression & Classification
+- Decision Trees
+- Random Forest
+- Feature Engineering
+- Model Evaluation
+
+---
+
+## 📈 Time Series & Predictive Analytics
+
+- ARIMA
+- SARIMA
+- LSTM
+- Time Series Forecasting
+- Predictive Modelling
+
+---
+
+## ⚙️ Backend & API Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi" />
+</p>
+
+- FastAPI
+- REST API Development
+- ML Model Integration
+
+---
+
+## 🐧 Development Environment & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,git,github,vscode" />
+</p>
+
+- Linux — Comfortable working in Linux environments
+- Git — Version Control
+- GitHub — Repository Management & Collaboration
+- VS Code — Development Environment
+
+---
+
+## 🔬 Currently Exploring
+
+Continuously expanding my expertise towards modern AI/ML Engineering.
+
+**Deep Learning**
+- PyTorch
+- Advanced Neural Networks
+- Transformer Architectures
+
+**Generative AI**
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Model Fine-tuning
+
+**AI Engineering & MLOps**
+- Docker
+- MLflow
+- Model Deployment
+- Experiment Tracking
+
+**Systems & Infrastructure**
+- Go
+- Distributed Systems
+- Cloud Infrastructure
+
+---
+
+## ⚙️ Engineering Philosophy
+
+> Learn deeply. Experiment continuously. Build intelligently.
+
+- **Problem Solving:** Focus on practical engineering challenges.
+- **Experimentation:** Test ideas, evaluate results and improve.
+- **Engineering Quality:** Write clean, maintainable and reproducible code.
+- **Continuous Learning:** Keep exploring new technologies and improving technical skills.
+
+---
+
+## 🤝 Let's Connect
+
+I'm interested in connecting with AI/ML engineers, Data Scientists, researchers, developers and technology professionals around the world.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/gino-james-010931255/">LinkedIn</a>
+  &nbsp; • &nbsp;
+  <a href="https://github.com/gino-james">GitHub</a>
+  &nbsp; • &nbsp;
+  <a href="https://gino-james-webgj-s1uy.onrender.com/">Portfolio</a>
+</p>
+
+<p align="center">
+  <b>LEARN. EXPERIMENT. ENGINEER. INNOVATE.</b>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4338CA,50:172554,100:080D1A&height=100&section=footer" width="100%"/>
+</p>
 
