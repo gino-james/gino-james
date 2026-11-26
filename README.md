@@ -108,7 +108,6 @@ My primary professional direction is **AI/ML Engineering**, supported by my foun
 </p>
 
 - FastAPI
-- REST API Development
 - ML Model Integration
 
 ---
@@ -123,6 +122,8 @@ My primary professional direction is **AI/ML Engineering**, supported by my foun
 - Git — Version Control
 - GitHub — Repository Management & Collaboration
 - VS Code — Development Environment
+- Jupyter Notebook
+- Anaconda
 
 ---
 
